@@ -28,6 +28,9 @@ export const RAIDER_IO = "https://raider.io";
 export const BIG_RAIDER_LOGO = "https://cdn.raiderio.net/images/brand/Logo_2ColorWhite.png";
 export const SMALL_RAIDER_LOGO = "https://cdn.raiderio.net/images/brand/Mark_2ColorWhite.svg";
 
+export const GITHUB_REPO = "https://github.com/hoffm670/mplus-ui";
+export const GITHUB_ISSUES = `${GITHUB_REPO}/issues`;
+
 export const SITE_TITLE = "Mythic Plus Title Tracker";
 
 export const CHARACTER_AND_REALM: string = "Character & Realm";
